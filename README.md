@@ -2,7 +2,7 @@
 
 A full-stack collaborative coding platform featuring real-time team chat, `@ai` code generation powered by the Gemini API, a line-numbered multi-language code editor, live file synchronization, and in-browser/server-side code execution with live preview.
 
-> **Live Demo:** _Add your deployed URL here_
+> **Live Demo:** [https://dev-collab-platform.ai.studio/project](https://dev-collab-platform.ai.studio/project)
 
 ## Screenshots
 
