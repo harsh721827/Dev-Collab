@@ -8,7 +8,7 @@ A full-stack collaborative coding platform featuring real-time team chat, `@ai` 
 
 | Dashboard | Workspace (Chat, Editor & Live Preview) |
 | --- | --- |
-| _Add screenshot of the project dashboard_ | _Add screenshot of the project workspace_ |
+ | _Add screenshot of the project workspace_ |
 
 ## Key Features
 
