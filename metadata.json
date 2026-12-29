@@ -1,0 +1,6 @@
+{
+  "name": "Soen Collaboration Platform",
+  "description": "Real-time collaborative project workspace with chat, AI coding assistance, and in-browser code execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
