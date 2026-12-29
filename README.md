@@ -6,9 +6,13 @@ A full-stack collaborative coding platform featuring real-time team chat, `@ai` 
 
 ## Screenshots
 
-| Dashboard | Workspace (Chat, Editor & Live Preview) |
-| --- | --- |
- | _Add screenshot of the project workspace_ |
+### Dashboard
+
+![Dev Collab Dashboard](./public/assets/aistudio/image_59f2a8e2.png)
+
+### Workspace (Chat, Editor & Live Preview)
+
+_Upload a screenshot of the project workspace to replace this note._
 
 ## Key Features
 
